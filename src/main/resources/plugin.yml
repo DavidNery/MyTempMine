@@ -1,0 +1,6 @@
+name: MyTempMine
+version: '1.0-SNAPSHOT'
+main: me.dery.mytempmine.MyTempMine
+api-version: '1.21'
+authors: [ Dery ]
+depend: [WorldGuard]

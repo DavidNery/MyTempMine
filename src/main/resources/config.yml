@@ -1,0 +1,23 @@
+commands:
+  givemine:
+    name: givemine
+    aliases: [ gm, givem ]
+
+settings:
+  # Tempo em segundos entre o uso de minas para evitar spam
+  global_cooldown: 30
+
+mines:
+  # ID da mina (usado no comando /givemine)
+  carvao:
+    # Lista de materiais e suas chances (Pesos)
+    # Não precisa somar 100%, o plugin calcula a proporção.
+    blocks:
+      COAL_ORE: 70.0
+      STONE: 25.0
+      COBBLESTONE: 5.0
+  diamante:
+    blocks:
+      DIAMOND_ORE: 20.0
+      EMERALD_ORE: 5.0
+      STONE: 75.0
